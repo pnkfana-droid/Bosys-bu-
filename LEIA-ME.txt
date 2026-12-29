@@ -1,0 +1,18 @@
+CHAT BOYS — PUBLICAR GRATUITAMENTE NA CLOUDFLARE
+
+O projeto já está estruturado para Cloudflare Workers + Static Assets e Groq.
+Você precisa fazer a publicação na sua conta; não compartilhe sua senha ou chave comigo.
+
+PASSOS (em computador é mais fácil; no iPhone pode ser limitado):
+1. Baixe e extraia este ZIP.
+2. Instale Node.js: https://nodejs.org/
+3. Abra o terminal na pasta extraída e execute: npm install
+4. Instale/entre na Cloudflare: npx wrangler login
+5. Cadastre a chave Groq como segredo: npx wrangler secret put GROQ_API_KEY
+   Cole a chave nova diretamente no terminal quando for solicitado.
+6. Publique: npm run deploy
+7. O Wrangler mostrará o endereço público *.workers.dev.
+
+A chave nunca fica no HTML. Não a envie em chats, prints ou repositórios.
+O plano gratuito da Groq tem limites de requisição/tokens que podem mudar.
+O histórico e personagens personalizados ficam no armazenamento local do navegador.
